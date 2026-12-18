@@ -6,15 +6,15 @@
     <description>Automatic macOS updates for Dayline.</description>
     <language>en</language>
     <item>
-      <title>Dayline 1.0.17</title>
-      <pubDate>Fri, 18 Dec 2026 21:56:16 GMT</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+      <title>Dayline 1.0.18</title>
+      <pubDate>Fri, 18 Dec 2026 21:59:12 GMT</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://raw.githubusercontent.com/mikebianchini/dayline-releases/main/releases/Dayline-1.0.17.zip"
-        sparkle:edSignature="e+UMXWKTIb2LJpvB72E44Epi6y7PTN+1rzx02+DHrz++9h0/tZKS/HmVCaEBofawZsI1cn5/LYTkrDRNLVGWAA=="
-        length="2597163"
+        url="https://raw.githubusercontent.com/mikebianchini/dayline-releases/main/releases/Dayline-1.0.18.zip"
+        sparkle:edSignature="qJceddXiqDLb3ST38HyTI7un0JqFYzEigSxhVpQvwEyTW2OfjgP1LO0nApU73jv+KD2w5Bx+8DRwHGOgmMSzDQ=="
+        length="2649484"
         type="application/octet-stream" />
     </item>
   </channel>
