@@ -6,15 +6,15 @@
     <description>Automatic macOS updates for Dayline.</description>
     <language>en</language>
     <item>
-      <title>Dayline 1.0.57</title>
-      <pubDate>Wed, 30 Dec 2026 13:26:05 GMT</pubDate>
-      <sparkle:version>57</sparkle:version>
-      <sparkle:shortVersionString>1.0.57</sparkle:shortVersionString>
+      <title>Dayline 1.0.58</title>
+      <pubDate>Sat, 02 Jan 2027 00:13:21 GMT</pubDate>
+      <sparkle:version>58</sparkle:version>
+      <sparkle:shortVersionString>1.0.58</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://raw.githubusercontent.com/mikebianchini/dayline-releases/main/releases/Dayline-1.0.57.zip"
-        sparkle:edSignature="TI8SQsgcy/G/QgTSdWjIbRS1egy1AhhqEJKBbUvK6priH458XOv1s1QpkpHGA3/5SYyKHbbL/MTL5SIYIu3SBQ=="
-        length="3071213"
+        url="https://raw.githubusercontent.com/mikebianchini/dayline-releases/main/releases/Dayline-1.0.58.zip"
+        sparkle:edSignature="Wm8L4K1nSxUFw0FSf2EHzdaDuYk41eYiBfreNHk5wLXCR4iLn5TE7Eao8ENXIkteRSeENQwwNCohrVhlthkZDg=="
+        length="3118511"
         type="application/octet-stream" />
     </item>
   </channel>
